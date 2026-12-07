@@ -11,7 +11,7 @@ def test_total_user_count():
     cur.execute("SELECT COUNT(*) FROM users")
     count = cur.fetchone()[0]
     conn.close()
-    assert count == 4
+    assert count == 5
 
 
 def test_active_users_count():
